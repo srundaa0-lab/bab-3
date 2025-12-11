@@ -1,0 +1,93 @@
+/* 1) Kode CSS: Body dan HTML */
+body, html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* 2) Lanjutan Kode CSS: Navbar, Header, Sidebar, Container (Desktop/Default) */
+.container {
+    display: grid;
+    grid-template-areas:
+        "navbar navbar navbar"
+        "header header header"
+        "sidebar content content"
+        "footer footer footer";
+    grid-template-rows: auto 200px 1fr auto;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    padding: 10px;
+}
+
+.navbar {
+    grid-area: navbar;
+    background-color: #333;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.header {
+    grid-area: header;
+    background-color: #4CAF50; /* #4CAF50: Hijau */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: #f4f4f4;
+    padding: 10px;
+}
+
+/* 3) Lanjutan Kode CSS: Content dan Footer */
+.content {
+    grid-area: content;
+    background-color: #fff;
+    border-right: 1px solid #ccc; /* Ada bagian kode yang terpotong di gambar 2: #f4f4f4, padding: 10px; */
+    padding: 10px;
+}
+
+/* Bagian 3 & 4 (sepertinya ada typo/kode yang terlewat di gambar) */
+/* Menggunakan #f4f4f4 untuk background, seperti yang terlihat sedikit di gambar 2*/
+/* #f4f4f4: */
+/* padding: 10px; */
+/* border-right: 1px solid #ccc; */
+
+.footer {
+    grid-area: footer;
+    background-color: #333;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+/* 4) Lanjutan Kode CSS: Responsive Design (Mobile View) */
+@media (max-width: 768px) {
+    .container {
+        grid-template-areas:
+            "header"
+            "navbar"
+            "content"
+            "sidebar"
+            "footer";
+        grid-template-rows: auto auto 1fr auto auto;
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        order: -1; /* Pindah sidebar di atas content */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}

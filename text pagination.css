@@ -1,0 +1,36 @@
+body {
+    font-family: Verdana;
+}
+
+.pagination ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex; /* Mengatur list menjadi horizontal */
+}
+
+.pagination ul li {
+    margin: 0 5px;
+}
+
+.pagination ul li a {
+    display: block;
+    padding: 8px 16px;
+    text-decoration: none;
+    color: #333;
+    background-color: #f2f2f2;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.pagination ul li a:hover {
+    color: #007bff;
+    background-color: #339f; /* Warna latar belakang saat di-hover (contoh warna biru muda/cyan) */
+    border-color: #007bff;
+}
+
+.pagination ul li a.active {
+    color: white;
+    background-color: #007bff; /* Warna latar belakang untuk halaman aktif */
+    border-color: #007bff;
+}
